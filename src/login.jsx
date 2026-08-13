@@ -1,7 +1,7 @@
 import { useState } from "react";
-import "./Login.css";
+import "./login.css";
 
-function Login({ onSuccess }) {
+function login({ onSuccess }) {
   const [mode, setMode] = useState("login");
 
   const [name, setName] = useState("");

@@ -329,3 +329,185 @@
   }
 
 }
+/* ADD TASK MODAL */
+
+.modal-overlay {
+  position: fixed;
+
+  inset: 0;
+
+  background: rgba(35, 30, 55, 0.35);
+
+  backdrop-filter: blur(5px);
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  z-index: 9999;
+
+  animation: fadeIn 0.2s ease;
+}
+
+.task-modal {
+  width: 430px;
+
+  background: white;
+
+  border-radius: 20px;
+
+  padding: 28px;
+
+  box-shadow:
+    0 25px 70px rgba(40, 30, 70, 0.2);
+
+  animation: modalIn 0.25s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modalIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.modal-header {
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: flex-start;
+
+  margin-bottom: 25px;
+}
+
+.modal-header h2 {
+  font-size: 20px;
+
+  margin-bottom: 5px;
+}
+
+.modal-header p {
+  color: #9999a6;
+
+  font-size: 11px;
+}
+
+.close-modal {
+  width: 32px;
+  height: 32px;
+
+  border-radius: 8px;
+
+  background: #f5f4f9;
+
+  color: #777784;
+
+  font-size: 20px;
+
+  cursor: pointer;
+}
+
+.modal-input {
+  margin-bottom: 18px;
+}
+
+.modal-input label {
+  display: block;
+
+  margin-bottom: 7px;
+
+  font-size: 12px;
+
+  font-weight: 600;
+
+  color: #4f4e59;
+}
+
+.modal-input input,
+.modal-input select {
+  width: 100%;
+
+  padding: 12px 13px;
+
+  border: 1px solid #e5e4ec;
+
+  border-radius: 9px;
+
+  background: #fafafd;
+
+  outline: none;
+
+  font-family: inherit;
+
+  font-size: 12px;
+}
+
+.modal-input input:focus,
+.modal-input select:focus {
+  border-color: #7659df;
+
+  box-shadow:
+    0 0 0 3px rgba(118, 89, 223, 0.08);
+}
+
+.modal-actions {
+  display: flex;
+
+  justify-content: flex-end;
+
+  gap: 10px;
+
+  margin-top: 25px;
+}
+
+.cancel-btn {
+  padding: 11px 18px;
+
+  border-radius: 9px;
+
+  background: #f1f0f5;
+
+  color: #666572;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.create-task-btn {
+  padding: 11px 20px;
+
+  border-radius: 9px;
+
+  background: #7659df;
+
+  color: white;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 7px 18px rgba(118, 89, 223, 0.25);
+}
+
+.create-task-btn:hover {
+  transform: translateY(-1px);
+}
